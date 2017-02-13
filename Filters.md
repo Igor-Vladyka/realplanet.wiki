@@ -26,7 +26,7 @@
 * 75 <= blue 
 
 ## Temperature
-> Medium monthly temperature (API example for Ukraine Historic Data in C)[http://climatedataapi.worldbank.org/climateweb/rest/v1/country/cru/tas/month/UKR.json]
+> Medium monthly temperature (API example for Ukraine Historic Data in C)http://climatedataapi.worldbank.org/climateweb/rest/v1/country/cru/tas/month/UKR.json]
 
 * white <= 0
 * 0 < blue < 10
@@ -35,7 +35,7 @@
 * 27 <= red
 
 ## Rains
-> Medium monthly rains (API example for Ukraine Historic Data in mm)[http://climatedataapi.worldbank.org/climateweb/rest/v1/country/cru/pr/month/UKR.json]
+> Medium monthly rains (API example for Ukraine Historic Data in mm)http://climatedataapi.worldbank.org/climateweb/rest/v1/country/cru/pr/month/UKR.json]
 
 * red <= 30
 * 30 < yellow < 80
